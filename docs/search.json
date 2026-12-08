@@ -1,59 +1,24 @@
 [
   {
-    "objectID": "website-traffic.html",
-    "href": "website-traffic.html",
-    "title": "Website Traffic Analytics",
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
     "section": "",
-    "text": "Willy Su\n\n2026-12-08"
+    "text": "Willy Su\n\n2026-12-07"
   },
   {
-    "objectID": "website-traffic.html#measurement-objective",
-    "href": "website-traffic.html#measurement-objective",
-    "title": "Website Traffic Analytics",
-    "section": "",
-    "text": "Evaluate how visitors discover and interact with my professional portfolio using Google Analytics 4."
+    "objectID": "digital-marketing.html#phd-orthodontics",
+    "href": "digital-marketing.html#phd-orthodontics",
+    "title": "Digital Marketing",
+    "section": "PhD Orthodontics",
+    "text": "PhD Orthodontics\nConsumer Insights & Marketing Research\n\nProject objective\nExplore how website information quality, credibility and trust relate to consultation intention among adults considering orthodontic treatment and parents seeking care for their children.\n\n\nMy contributions\n\nDeveloped survey questions and a consumer research approach using Qualtrics.\nIdentified key measures of website trust, credibility, information quality and consultation intention.\nProposed descriptive statistics, group comparisons and regression where appropriate.\n\n\nQualtrics Consumer Insights Survey Research Data Analysis\n\n\nResearch design and proposed analysis; no confidential client data or unapproved findings are published here."
   },
   {
-    "objectID": "website-traffic.html#key-metrics",
-    "href": "website-traffic.html#key-metrics",
-    "title": "Website Traffic Analytics",
-    "section": "Key metrics",
-    "text": "Key metrics\n\n\n\nMetric\nPurpose\n\n\n\n\nActive users\nAudience size\n\n\nSessions\nWebsite visits\n\n\nEngagement rate\nShare of engaged sessions\n\n\nTraffic source\nAcquisition channels\n\n\nPage views\nContent interest"
-  },
-  {
-    "objectID": "website-traffic.html#reporting-status",
-    "href": "website-traffic.html#reporting-status",
-    "title": "Website Traffic Analytics",
-    "section": "Reporting status",
-    "text": "Reporting status\nActual portfolio traffic data have not been supplied for this report. No real traffic results are claimed. Once tracking is configured and data are available, this page should be updated with the reporting period, actual metrics, charts and interpretation.\nView the synthetic analysis example to see the intended analytical workflow."
-  },
-  {
-    "objectID": "presentation.html#research-objective",
-    "href": "presentation.html#research-objective",
-    "title": "Communicating Marketing Insights Through Data",
-    "section": "Research Objective",
-    "text": "Research Objective\n\n01 / CONSUMER RESEARCH\n\n\n\nCredibility\nUnderstand how consumers evaluate information and trust.\n\n\nIntention\nExplore how digital experiences influence consultation intention.\n\n\nDecisions\nTranslate consumer insights into marketing recommendations."
-  },
-  {
-    "objectID": "presentation.html#analytical-workflow",
-    "href": "presentation.html#analytical-workflow",
-    "title": "Communicating Marketing Insights Through Data",
-    "section": "Analytical Workflow",
-    "text": "Analytical Workflow\n\n02 / FROM DATA TO INSIGHTS\n\n\n\n01 · Collect\nGather survey responses and digital marketing metrics.\n\n\n02 · Prepare\nClean data and check missing values.\n\n\n03 · Analyze\nUse R to summarize patterns and compare groups.\n\n\n04 · Communicate\nPresent findings through charts and recommendations."
-  },
-  {
-    "objectID": "presentation.html#engagement-by-channel",
-    "href": "presentation.html#engagement-by-channel",
-    "title": "Communicating Marketing Insights Through Data",
-    "section": "Engagement by Channel",
-    "text": "Engagement by Channel\n\n03 / DATA VISUALIZATION WITH R\n\n\n\nIllustrative simulated engagement rates for visualization practice; not actual campaign results."
-  },
-  {
-    "objectID": "presentation.html#marketing-implications",
-    "href": "presentation.html#marketing-implications",
-    "title": "Communicating Marketing Insights Through Data",
-    "section": "Marketing Implications",
-    "text": "Marketing Implications\n\n04 / TURNING INSIGHTS INTO ACTION\n\n\n\nContent\nPrioritize clear, credible and relevant information.\n\n\nMeasurement\nTrack engagement and consultation-related outcomes.\n\n\nEvidence\nValidate recommendations using actual consumer and campaign data.\n\n\nReturn to Portfolio"
+    "objectID": "digital-marketing.html#golf-performance-lab",
+    "href": "digital-marketing.html#golf-performance-lab",
+    "title": "Digital Marketing",
+    "section": "Golf Performance Lab",
+    "text": "Golf Performance Lab\nDigital Marketing Strategy\n\nProject objective\nDevelop practical strategies to increase brand awareness and customer engagement for a golf coaching business.\n\n\nMy contributions\n\nRecommended social media content highlighting personalized coaching and swing analysis.\nProposed seasonal promotions and branded golf challenges to encourage engagement.\nIdentified implementation challenges, including limited marketing resources, staffing and data collection.\n\n\nSocial Media Competitive Analysis Marketing Strategy Customer Engagement\n\n\nThese are proposed marketing strategies, not measured campaign outcomes."
   },
   {
     "objectID": "index.html",
@@ -91,95 +56,60 @@
     "text": "Source: instructor-independent synthetic example created for this portfolio demonstration. Each row represents a hypothetical traffic channel, not an actual observation from GA4.\n\n\n\nVariable\nType\nDefinition\n\n\n\n\nchannel\nCharacter\nHypothetical acquisition channel\n\n\nsessions\nInteger\nIllustrative session count\n\n\nengaged_sessions\nInteger\nIllustrative engaged session count\n\n\nengagement_rate\nNumeric\nEngaged sessions divided by sessions\n\n\n\nExample CSV"
   },
   {
-    "objectID": "analysis-report.html",
-    "href": "analysis-report.html",
-    "title": "Reproducible Analytics Example",
+    "objectID": "presentation.html#research-objective",
+    "href": "presentation.html#research-objective",
+    "title": "Communicating Marketing Insights Through Data",
+    "section": "Research Objective",
+    "text": "Research Objective\n\n01 / CONSUMER RESEARCH\n\n\n\nCredibility\nUnderstand how consumers evaluate information and trust.\n\n\nIntention\nExplore how digital experiences influence consultation intention.\n\n\nDecisions\nTranslate consumer insights into marketing recommendations."
+  },
+  {
+    "objectID": "presentation.html#analytical-workflow",
+    "href": "presentation.html#analytical-workflow",
+    "title": "Communicating Marketing Insights Through Data",
+    "section": "Analytical Workflow",
+    "text": "Analytical Workflow\n\n02 / FROM DATA TO INSIGHTS\n\n\n\n01 · Collect\nGather survey responses and digital marketing metrics.\n\n\n02 · Prepare\nClean data and check missing values.\n\n\n03 · Analyze\nUse R to summarize patterns and compare groups.\n\n\n04 · Communicate\nPresent findings through charts and recommendations."
+  },
+  {
+    "objectID": "presentation.html#engagement-by-channel",
+    "href": "presentation.html#engagement-by-channel",
+    "title": "Communicating Marketing Insights Through Data",
+    "section": "Engagement by Channel",
+    "text": "Engagement by Channel\n\n03 / DATA VISUALIZATION WITH R\n\n\n\nIllustrative simulated engagement rates for visualization practice; not actual campaign results."
+  },
+  {
+    "objectID": "presentation.html#marketing-implications",
+    "href": "presentation.html#marketing-implications",
+    "title": "Communicating Marketing Insights Through Data",
+    "section": "Marketing Implications",
+    "text": "Marketing Implications\n\n04 / TURNING INSIGHTS INTO ACTION\n\n\n\nContent\nPrioritize clear, credible and relevant information.\n\n\nMeasurement\nTrack engagement and consultation-related outcomes.\n\n\nEvidence\nValidate recommendations using actual consumer and campaign data.\n\n\nReturn to Portfolio"
+  },
+  {
+    "objectID": "website-traffic.html",
+    "href": "website-traffic.html",
+    "title": "Website Traffic Analytics",
     "section": "",
-    "text": "Demonstrate how to summarize engagement by acquisition channel using synthetic data. This is not actual GA4 traffic."
+    "text": "Willy Su\n\n2026-12-08"
   },
   {
-    "objectID": "analysis-report.html#objective",
-    "href": "analysis-report.html#objective",
-    "title": "Reproducible Analytics Example",
-    "section": "",
-    "text": "Demonstrate how to summarize engagement by acquisition channel using synthetic data. This is not actual GA4 traffic."
+    "objectID": "website-traffic.html#traffic-acquisition",
+    "href": "website-traffic.html#traffic-acquisition",
+    "title": "Website Traffic Analytics",
+    "section": "Traffic Acquisition",
+    "text": "Traffic Acquisition\nIdentify how visitors reach the website using GA4 traffic acquisition reports. Channel and source results will be added after tracking is configured and data are available."
   },
   {
-    "objectID": "analysis-report.html#analysis",
-    "href": "analysis-report.html#analysis",
-    "title": "Reproducible Analytics Example",
-    "section": "Analysis",
-    "text": "Analysis\n\ntraffic &lt;- read.csv(\"data/example.csv\")\ntraffic$engagement_rate &lt;- traffic$engaged_sessions / traffic$sessions\ntraffic\n\n         channel sessions engaged_sessions engagement_rate\n1 Organic Search       40               28             0.7\n2         Direct       30               18             0.6\n3       Referral       20               10             0.5\n4         Social       10                4             0.4\n\nbarplot(traffic$engagement_rate * 100, names.arg = traffic$channel,\n        col = \"#315d80\", ylab = \"Engagement rate (%)\", ylim = c(0,100))"
+    "objectID": "website-traffic.html#user-engagement",
+    "href": "website-traffic.html#user-engagement",
+    "title": "Website Traffic Analytics",
+    "section": "User Engagement",
+    "text": "User Engagement\nReview page views, engagement rate and popular pages to understand which portfolio content attracts visitor interest. Results are pending."
   },
   {
-    "objectID": "analysis-report.html#interpretation",
-    "href": "analysis-report.html#interpretation",
-    "title": "Reproducible Analytics Example",
-    "section": "Interpretation",
-    "text": "Interpretation\nIn this illustrative dataset, organic search has the highest engagement rate (70%). The example demonstrates a comparison method, not a finding about my portfolio.\nCodebook"
-  },
-  {
-    "objectID": "digital-marketing.html",
-    "href": "digital-marketing.html",
-    "title": "Digital Marketing",
-    "section": "",
-    "text": "Willy Su\n\n2026-12-07"
-  },
-  {
-    "objectID": "digital-marketing.html#phd-orthodontics",
-    "href": "digital-marketing.html#phd-orthodontics",
-    "title": "Digital Marketing",
-    "section": "PhD Orthodontics",
-    "text": "PhD Orthodontics\nConsumer Insights & Marketing Research\n\nProject objective\nExplore how website information quality, credibility and trust relate to consultation intention among adults considering orthodontic treatment and parents seeking care for their children.\n\n\nMy contributions\n\nDeveloped survey questions and a consumer research approach using Qualtrics.\nIdentified key measures of website trust, credibility, information quality and consultation intention.\nProposed descriptive statistics, group comparisons and regression where appropriate.\n\n\nQualtrics Consumer Insights Survey Research Data Analysis\n\n\nResearch design and proposed analysis; no confidential client data or unapproved findings are published here."
-  },
-  {
-    "objectID": "digital-marketing.html#golf-performance-lab",
-    "href": "digital-marketing.html#golf-performance-lab",
-    "title": "Digital Marketing",
-    "section": "Golf Performance Lab",
-    "text": "Golf Performance Lab\nDigital Marketing Strategy\n\nProject objective\nDevelop practical strategies to increase brand awareness and customer engagement for a golf coaching business.\n\n\nMy contributions\n\nRecommended social media content highlighting personalized coaching and swing analysis.\nProposed seasonal promotions and branded golf challenges to encourage engagement.\nIdentified implementation challenges, including limited marketing resources, staffing and data collection.\n\n\nSocial Media Competitive Analysis Marketing Strategy Customer Engagement\n\n\nThese are proposed marketing strategies, not measured campaign outcomes."
-  },
-  {
-    "objectID": "marketing-analytics.html",
-    "href": "marketing-analytics.html",
-    "title": "Marketing Analytics",
-    "section": "",
-    "text": "Willy Su\n\n2026-12-07"
-  },
-  {
-    "objectID": "marketing-analytics.html#sql-bigquery",
-    "href": "marketing-analytics.html#sql-bigquery",
-    "title": "Marketing Analytics",
-    "section": "SQL & BigQuery",
-    "text": "SQL & BigQuery\nPracticed querying datasets, filtering records, joining tables and aggregating results to answer business questions. These techniques help turn raw records into useful summaries for marketing analysis.\n\nSQL BigQuery Data Aggregation"
-  },
-  {
-    "objectID": "marketing-analytics.html#case-31-data-preparation-analysis",
-    "href": "marketing-analytics.html#case-31-data-preparation-analysis",
-    "title": "Marketing Analytics",
-    "section": "Case 31 — Data Preparation & Analysis",
-    "text": "Case 31 — Data Preparation & Analysis\nWorked on preparing research data and organizing research questions, variables and appropriate statistical methods in an analysis table. This workflow helps connect research objectives with measurable evidence.\n\nData Preparation Research Design"
-  },
-  {
-    "objectID": "marketing-analytics.html#r-statistical-analysis",
-    "href": "marketing-analytics.html#r-statistical-analysis",
-    "title": "Marketing Analytics",
-    "section": "R & Statistical Analysis",
-    "text": "R & Statistical Analysis\nStudied confirmatory factor analysis (CFA) and structural equation modeling (SEM) in R. CFA evaluates how observed indicators relate to underlying constructs, while SEM can examine relationships between constructs. These methods are relevant to consumer research and measurement quality.\n\nR lavaan CFA SEM"
-  },
-  {
-    "objectID": "marketing-analytics.html#data-visualization-reproducible-research",
-    "href": "marketing-analytics.html#data-visualization-reproducible-research",
-    "title": "Marketing Analytics",
-    "section": "Data Visualization & Reproducible Research",
-    "text": "Data Visualization & Reproducible Research\nUse Quarto to combine code, explanations and analytical outputs in a single report. The linked demonstration illustrates a reproducible workflow and documents variables in a codebook.\nView analysis report View codebook\n\nThe linked demonstration uses synthetic data, not actual client or website performance. Coursework summaries above describe methods studied rather than verified project findings."
-  },
-  {
-    "objectID": "marketing-analytics.html#website-analytics",
-    "href": "marketing-analytics.html#website-analytics",
-    "title": "Marketing Analytics",
-    "section": "Website Analytics",
-    "text": "Website Analytics\nGoogle Analytics 4 supports the measurement of website traffic, acquisition and engagement. The dedicated website analytics page describes the measurement plan.\nExplore website traffic analytics"
+    "objectID": "website-traffic.html#key-insights",
+    "href": "website-traffic.html#key-insights",
+    "title": "Website Traffic Analytics",
+    "section": "Key Insights",
+    "text": "Key Insights\nActual metrics, charts and interpretation will be added once data are available. No conclusions about visitor behavior can be drawn yet.\nView the synthetic analysis example to see the intended analytical workflow."
   },
   {
     "objectID": "resume.html",
@@ -231,24 +161,73 @@
     "text": "License & Honors\n\nCalifornia Insurance Producer License\nDean’s Honor List, Cal Poly Pomona"
   },
   {
-    "objectID": "website-traffic.html#traffic-acquisition",
-    "href": "website-traffic.html#traffic-acquisition",
-    "title": "Website Traffic Analytics",
-    "section": "Traffic Acquisition",
-    "text": "Traffic Acquisition\nIdentify how visitors reach the website using GA4 traffic acquisition reports. Channel and source results will be added after tracking is configured and data are available."
+    "objectID": "analysis-report.html",
+    "href": "analysis-report.html",
+    "title": "Reproducible Analytics Example",
+    "section": "",
+    "text": "Demonstrate how to summarize engagement by acquisition channel using synthetic data. This is not actual GA4 traffic."
   },
   {
-    "objectID": "website-traffic.html#user-engagement",
-    "href": "website-traffic.html#user-engagement",
-    "title": "Website Traffic Analytics",
-    "section": "User Engagement",
-    "text": "User Engagement\nReview page views, engagement rate and popular pages to understand which portfolio content attracts visitor interest. Results are pending."
+    "objectID": "analysis-report.html#objective",
+    "href": "analysis-report.html#objective",
+    "title": "Reproducible Analytics Example",
+    "section": "",
+    "text": "Demonstrate how to summarize engagement by acquisition channel using synthetic data. This is not actual GA4 traffic."
   },
   {
-    "objectID": "website-traffic.html#key-insights",
-    "href": "website-traffic.html#key-insights",
-    "title": "Website Traffic Analytics",
-    "section": "Key Insights",
-    "text": "Key Insights\nActual metrics, charts and interpretation will be added once data are available. No conclusions about visitor behavior can be drawn yet.\nView the synthetic analysis example to see the intended analytical workflow."
+    "objectID": "analysis-report.html#analysis",
+    "href": "analysis-report.html#analysis",
+    "title": "Reproducible Analytics Example",
+    "section": "Analysis",
+    "text": "Analysis\n\ntraffic &lt;- read.csv(\"data/example.csv\")\ntraffic$engagement_rate &lt;- traffic$engaged_sessions / traffic$sessions\ntraffic\n\n         channel sessions engaged_sessions engagement_rate\n1 Organic Search       40               28             0.7\n2         Direct       30               18             0.6\n3       Referral       20               10             0.5\n4         Social       10                4             0.4\n\nbarplot(traffic$engagement_rate * 100, names.arg = traffic$channel,\n        col = \"#315d80\", ylab = \"Engagement rate (%)\", ylim = c(0,100))"
+  },
+  {
+    "objectID": "analysis-report.html#interpretation",
+    "href": "analysis-report.html#interpretation",
+    "title": "Reproducible Analytics Example",
+    "section": "Interpretation",
+    "text": "Interpretation\nIn this illustrative dataset, organic search has the highest engagement rate (70%). The example demonstrates a comparison method, not a finding about my portfolio.\nCodebook"
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "Willy Su\n\n2026-12-07"
+  },
+  {
+    "objectID": "marketing-analytics.html#sql-bigquery",
+    "href": "marketing-analytics.html#sql-bigquery",
+    "title": "Marketing Analytics",
+    "section": "SQL & BigQuery",
+    "text": "SQL & BigQuery\nPracticed querying datasets, filtering records, joining tables and aggregating results to answer business questions. These techniques help turn raw records into useful summaries for marketing analysis.\n\nSQL BigQuery Data Aggregation"
+  },
+  {
+    "objectID": "marketing-analytics.html#case-31-data-preparation-analysis",
+    "href": "marketing-analytics.html#case-31-data-preparation-analysis",
+    "title": "Marketing Analytics",
+    "section": "Case 31 — Data Preparation & Analysis",
+    "text": "Case 31 — Data Preparation & Analysis\nWorked on preparing research data and organizing research questions, variables and appropriate statistical methods in an analysis table. This workflow helps connect research objectives with measurable evidence.\n\nData Preparation Research Design"
+  },
+  {
+    "objectID": "marketing-analytics.html#r-statistical-analysis",
+    "href": "marketing-analytics.html#r-statistical-analysis",
+    "title": "Marketing Analytics",
+    "section": "R & Statistical Analysis",
+    "text": "R & Statistical Analysis\nStudied confirmatory factor analysis (CFA) and structural equation modeling (SEM) in R. CFA evaluates how observed indicators relate to underlying constructs, while SEM can examine relationships between constructs. These methods are relevant to consumer research and measurement quality.\n\nR lavaan CFA SEM"
+  },
+  {
+    "objectID": "marketing-analytics.html#data-visualization-reproducible-research",
+    "href": "marketing-analytics.html#data-visualization-reproducible-research",
+    "title": "Marketing Analytics",
+    "section": "Data Visualization & Reproducible Research",
+    "text": "Data Visualization & Reproducible Research\nUse Quarto to combine code, explanations and analytical outputs in a single report. The linked demonstration illustrates a reproducible workflow and documents variables in a codebook.\nView analysis report View codebook\n\nThe linked demonstration uses synthetic data, not actual client or website performance. Coursework summaries above describe methods studied rather than verified project findings."
+  },
+  {
+    "objectID": "marketing-analytics.html#website-analytics",
+    "href": "marketing-analytics.html#website-analytics",
+    "title": "Marketing Analytics",
+    "section": "Website Analytics",
+    "text": "Website Analytics\nGoogle Analytics 4 supports the measurement of website traffic, acquisition and engagement. The dedicated website analytics page describes the measurement plan.\nExplore website traffic analytics"
   }
 ]
