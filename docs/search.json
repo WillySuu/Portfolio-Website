@@ -91,25 +91,39 @@
     "text": "Willy Su\n\n2026-12-08"
   },
   {
+    "objectID": "website-traffic.html#page-views-by-page",
+    "href": "website-traffic.html#page-views-by-page",
+    "title": "Website Traffic Analytics",
+    "section": "Page Views by Page",
+    "text": "Page Views by Page\nInitial page views recorded on the published portfolio website.\n\n\n\nHome\n\n2\n\n\n\nDigital Marketing\n\n1\n\n\n\nMarketing Analytics\n\n1\n\n\n\nPresentation\n\n1\n\n\n\nResume\n\n1\n\n\n\nWebsite Traffic Analytics\n\n1\n\n\n\n\nSource: Google Analytics 4, Realtime Pages, December 8, 2026."
+  },
+  {
     "objectID": "website-traffic.html#traffic-acquisition",
     "href": "website-traffic.html#traffic-acquisition",
     "title": "Website Traffic Analytics",
     "section": "Traffic Acquisition",
-    "text": "Traffic Acquisition\nIdentify how visitors reach the website using GA4 traffic acquisition reports. Channel and source results will be added after tracking is configured and data are available."
+    "text": "Traffic Acquisition\nGoogle Analytics 4 has been successfully configured to collect website traffic data. Future reports will examine traffic sources and acquisition channels to better understand how visitors discover the portfolio.\nTraffic source data are not yet available in the initial realtime report."
   },
   {
     "objectID": "website-traffic.html#user-engagement",
     "href": "website-traffic.html#user-engagement",
     "title": "Website Traffic Analytics",
     "section": "User Engagement",
-    "text": "User Engagement\nReview page views, engagement rate and popular pages to understand which portfolio content attracts visitor interest. Results are pending."
+    "text": "User Engagement\nThe initial realtime report recorded nine total page views across seven page paths. Seven views were associated with the six published portfolio pages.\nThe homepage received two views, while each of the other five published pages received one view. These results confirm that GA4 is collecting page-level activity across the main sections of the portfolio.\nSession and engagement rate data will be reviewed when standard reports become available."
   },
   {
     "objectID": "website-traffic.html#key-insights",
     "href": "website-traffic.html#key-insights",
     "title": "Website Traffic Analytics",
     "section": "Key Insights",
-    "text": "Key Insights\nActual metrics, charts and interpretation will be added once data are available. No conclusions about visitor behavior can be drawn yet.\nView the synthetic analysis example to see the intended analytical workflow."
+    "text": "Key Insights\n\nGoogle Analytics 4 tracking is active and receiving website activity.\nAll six main portfolio pages recorded at least one view.\nThe homepage received the highest number of views in the initial snapshot.\nAdditional data collection is needed to evaluate traffic patterns and visitor engagement."
+  },
+  {
+    "objectID": "website-traffic.html#data-source-and-limitations",
+    "href": "website-traffic.html#data-source-and-limitations",
+    "title": "Website Traffic Analytics",
+    "section": "Data Source and Limitations",
+    "text": "Data Source and Limitations\nData source: Google Analytics 4 — Realtime Overview and Realtime Pages.\nCollection date: December 8, 2026.\nReporting window: 30 minutes.\nThe initial report includes two views from a page path without the published website prefix, which may represent local testing activity. These views are excluded from the published website chart but retained in the overall GA4 totals.\nThe reported active user count may also include testing activity. Due to the limited reporting period and small sample size, the results should not be interpreted as representative of long-term website performance.\nThe figures presented on this page are a static snapshot rather than a live dashboard.\nView the synthetic analysis example to see the intended analytical workflow."
   },
   {
     "objectID": "resume.html",

@@ -160,56 +160,125 @@ main:has(.traffic-banner) {max-width:1100px;width:100%;margin-inline:auto;paddin
 .traffic-kpi,.traffic-panel {background:white;border:1px solid #dce4ec;border-radius:18px;padding:clamp(18px,3vw,30px);}
 .traffic-kpi p {margin:.3rem 0;color:#526477;font-size:.9rem;}
 .traffic-kpi strong {color:#173149;}
-.traffic-value {font-size:1.65rem;font-weight:700;color:#173149;margin:.6rem 0;}
+.traffic-value {display:block;font-size:2rem;font-weight:700;color:#173149;margin:.6rem 0;}
 .traffic-panel {margin-bottom:20px;}
 .traffic-panel h2 {border:0;margin:0 0 1rem;padding:0;}
 .traffic-status {background:#f1f5f9;border-radius:12px;padding:1rem;margin:1rem 0;}
+.traffic-active {color:#15803d;font-weight:700;}
+.traffic-bar-row {display:grid;grid-template-columns:180px 1fr 30px;align-items:center;gap:14px;margin:16px 0;}
+.traffic-bar-track {background:#edf2f7;border-radius:6px;overflow:hidden;}
+.traffic-bar {background:#173149;height:25px;border-radius:6px;}
+.traffic-note {color:#64748b;font-size:.85rem;margin-top:1.2rem;}
 @media(max-width:850px){.traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
-@media(max-width:480px){.traffic-grid{grid-template-columns:1fr;}}
+@media(max-width:480px){.traffic-grid{grid-template-columns:1fr;}.traffic-bar-row{grid-template-columns:110px 1fr 20px;font-size:.8rem;}}
 </style>
 <div class="traffic-banner">
 <p>GOOGLE ANALYTICS 4 · PORTFOLIO PERFORMANCE</p>
 <section id="website-traffic-analytics" class="level1">
 <h1>Website Traffic Analytics</h1>
 <p>Evaluate how visitors discover and interact with my professional portfolio using Google Analytics 4.</p>
+<p>Willy Su · December 8, 2026</p>
 </section>
 </div>
 <div class="traffic-status">
-<p><strong>Reporting status:</strong> Tracking setup pending. Reporting period: not yet available. No actual traffic results are claimed.</p>
+<p><strong>Tracking status:</strong> <span class="traffic-active">Active</span></p>
+<p><strong>Reporting period:</strong> December 8, 2026 — Initial 30-minute realtime snapshot.</p>
 </div>
 <div class="traffic-grid">
 <div class="traffic-kpi">
-<p><strong>Active users</strong></p>
-<p><span class="traffic-value">Pending</span></p>
-<p>Audience size</p>
+<p><strong>Active Users</strong></p>
+<p><span class="traffic-value">2</span></p>
+<p>All tracked traffic</p>
 </div>
 <div class="traffic-kpi">
-<p><strong>Sessions</strong></p>
-<p><span class="traffic-value">Pending</span></p>
-<p>Website visits</p>
+<p><strong>Total Page Views</strong></p>
+<p><span class="traffic-value">9</span></p>
+<p>All tracked traffic</p>
 </div>
 <div class="traffic-kpi">
-<p><strong>Page views</strong></p>
-<p><span class="traffic-value">Pending</span></p>
-<p>Content interest</p>
+<p><strong>Published Website Views</strong></p>
+<p><span class="traffic-value">7</span></p>
+<p>Published website paths</p>
 </div>
 <div class="traffic-kpi">
-<p><strong>Engagement rate</strong></p>
-<p><span class="traffic-value">Pending</span></p>
-<p>Share of engaged sessions</p>
+<p><strong>Published Pages Viewed</strong></p>
+<p><span class="traffic-value">6</span></p>
+<p>Distinct published page paths</p>
 </div>
 </div>
+<section id="page-views-by-page" class="level2 traffic-panel">
+<h2 class="anchored" data-anchor-id="page-views-by-page">Page Views by Page</h2>
+<p>Initial page views recorded on the published portfolio website.</p>
+<div role="img" aria-label="Home: 2 views. Digital Marketing, Marketing Analytics, Presentation, Resume and Website Traffic Analytics: 1 view each.">
+
+<div class="traffic-bar-row">
+<span>Home</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:100%"></div></div>
+<strong>2</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Digital Marketing</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Marketing Analytics</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Presentation</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Resume</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Website Traffic Analytics</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+</div>
+
+<p class="traffic-note">Source: Google Analytics 4, Realtime Pages, December 8, 2026.</p>
+</section>
 <section id="traffic-acquisition" class="level2 traffic-panel">
 <h2 class="anchored" data-anchor-id="traffic-acquisition">Traffic Acquisition</h2>
-<p>Identify how visitors reach the website using GA4 traffic acquisition reports. Channel and source results will be added after tracking is configured and data are available.</p>
+<p>Google Analytics 4 has been successfully configured to collect website traffic data. Future reports will examine traffic sources and acquisition channels to better understand how visitors discover the portfolio.</p>
+<p>Traffic source data are not yet available in the initial realtime report.</p>
 </section>
 <section id="user-engagement" class="level2 traffic-panel">
 <h2 class="anchored" data-anchor-id="user-engagement">User Engagement</h2>
-<p>Review page views, engagement rate and popular pages to understand which portfolio content attracts visitor interest. Results are pending.</p>
+<p>The initial realtime report recorded nine total page views across seven page paths. Seven views were associated with the six published portfolio pages.</p>
+<p>The homepage received two views, while each of the other five published pages received one view. These results confirm that GA4 is collecting page-level activity across the main sections of the portfolio.</p>
+<p>Session and engagement rate data will be reviewed when standard reports become available.</p>
 </section>
 <section id="key-insights" class="level2 traffic-panel">
 <h2 class="anchored" data-anchor-id="key-insights">Key Insights</h2>
-<p>Actual metrics, charts and interpretation will be added once data are available. No conclusions about visitor behavior can be drawn yet.</p>
+<ul>
+<li>Google Analytics 4 tracking is active and receiving website activity.</li>
+<li>All six main portfolio pages recorded at least one view.</li>
+<li>The homepage received the highest number of views in the initial snapshot.</li>
+<li>Additional data collection is needed to evaluate traffic patterns and visitor engagement.</li>
+</ul>
+</section>
+<section id="data-source-and-limitations" class="level2 traffic-panel">
+<h2 class="anchored" data-anchor-id="data-source-and-limitations">Data Source and Limitations</h2>
+<p><strong>Data source:</strong> Google Analytics 4 — Realtime Overview and Realtime Pages.</p>
+<p><strong>Collection date:</strong> December 8, 2026.</p>
+<p><strong>Reporting window:</strong> 30 minutes.</p>
+<p>The initial report includes two views from a page path without the published website prefix, which may represent local testing activity. These views are excluded from the published website chart but retained in the overall GA4 totals.</p>
+<p>The reported active user count may also include testing activity. Due to the limited reporting period and small sample size, the results should not be interpreted as representative of long-term website performance.</p>
+<p>The figures presented on this page are a static snapshot rather than a live dashboard.</p>
 <p><a href="./analysis-report.html">View the synthetic analysis example</a> to see the intended analytical workflow.</p>
 </section>
 
