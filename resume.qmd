@@ -1,0 +1,122 @@
+---
+title: "Resume"
+author: "Willy Su"
+date: 2026-12-07
+description: "Education, professional experience and skills of Willy Su."
+toc: false
+page-layout: full
+format:
+  html:
+    title-block-style: none
+---
+
+```{=html}
+<style>
+main:has(.cv-banner) #title-block-header {display:none;}
+main:has(.cv-banner) {max-width:1100px;width:100%;margin-inline:auto;padding-inline:clamp(16px,4vw,48px);}
+.cv-banner {background:#173149;color:#fff;border-radius:22px;padding:clamp(24px,5vw,52px);margin:1.5rem 0 2rem;}
+.cv-banner h1,.cv-banner h2 {color:white;border:0;margin:.5rem 0;}
+.cv-banner p {color:#e2e8f0;}
+.cv-banner h1 {font-size:clamp(2rem,4vw,3rem);}
+.cv-section {border:1px solid #dce4ec;border-radius:18px;padding:clamp(20px,4vw,36px);margin-bottom:24px;background:white;}
+.cv-section h2 {border:0;margin:0 0 1rem;padding:0;}
+.cv-section h3 {font-size:1.12rem;margin:.2rem 0 .4rem;}
+.cv-job {border-left:3px solid #7292b2;padding:0 0 .6rem 1rem;margin:1.4rem 0;}
+.cv-job p em {color:#526477;font-size:.9rem;}
+.cv-edu {background:#f1f5f9;border-radius:12px;padding:1rem;margin:.8rem 0;}
+.cv-section li {margin:.35rem 0;}
+.cv-skills li {background:#f1f5f9;border-radius:10px;padding:.7rem 1rem;list-style:none;}
+.cv-skills ul {padding-left:0;}
+@media(max-width:600px){.cv-section,.cv-banner{border-radius:14px;}.cv-job{padding-left:.7rem;}}
+</style>
+```
+
+::: {.cv-banner}
+[Professional profile]{.eyebrow}
+
+# Resume
+
+**Willy Su** · Marketing & Analytics
+
+## Professional Summary
+
+Licensed California Insurance Producer with experience in insurance product analysis, customized quotes and eCommerce performance analysis. Bilingual in English and Mandarin Chinese. Currently pursuing a Master of Science in Digital Marketing, with an interest in market research, consumer behavior and data-driven business decisions.
+:::
+
+:::: {.cv-section}
+## Education
+
+::: {.cv-edu}
+**California State Polytechnic University, Pomona**
+
+- Master of Science, Digital Marketing (expected 2027)
+- Bachelor's Degree, International Business (2024)
+:::
+
+::: {.cv-edu}
+**Ivy Collegiate Academy** — High School Diploma (2019)
+:::
+::::
+
+:::: {.cv-section}
+## Professional Experience
+
+::: {.cv-job}
+### TransGlobal Holding Company | Regional Specialist
+
+*August 2023 – Present*
+
+- Generate 15+ customized insurance quotes daily by analyzing client financial profiles.
+- Collaborate with internal teams to compare product options and refine sales approaches.
+- Apply product knowledge to support client communication and coverage recommendations.
+:::
+
+::: {.cv-job}
+### The Best Qualifier | Business Analyst
+
+*September 2021 – July 2023*
+
+- Optimized 20+ eCommerce product listings daily using keyword strategy and performance data.
+- Analyzed sales data to identify performance gaps and support improvements in product positioning.
+:::
+
+::: {.cv-job}
+### European Chamber of Commerce Taiwan (ECCT) | Summer Intern
+
+*June – August 2021*
+
+- Consolidated regulatory data into actionable insights for stakeholders.
+- Researched sustainability policies and market trends in Taiwan.
+:::
+
+::: {.cv-job}
+### European Union Center in Taiwan (EUTW) | Summer / Joint Intern
+
+*June – August 2021*
+
+- Produced audience-focused biweekly newsletters to support outreach.
+:::
+::::
+
+:::: {.cv-section}
+## Volunteer Experience
+
+- International Companions for Learning, National Taiwan University (March – June 2021)
+- Mexico Outreach, Azusa Pacific University (June – July 2018)
+::::
+
+:::: {.cv-section .cv-skills}
+## Professional Skills
+
+- **Business:** Market Analysis, Data Analysis, Product Analysis, Microsoft Excel, R (Basic)
+- **Languages:** English and Mandarin Chinese (Bilingual)
+- **Graduate coursework tools:** SQL, Google BigQuery, Google Analytics 4, Looker Studio (Foundational), Quarto
+::::
+
+:::: {.cv-section}
+## License & Honors
+
+- California Insurance Producer License
+- Dean’s Honor List, Cal Poly Pomona
+::::
+

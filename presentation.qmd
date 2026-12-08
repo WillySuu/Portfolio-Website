@@ -1,0 +1,124 @@
+---
+title: "Communicating Marketing Insights Through Data"
+author: "Willy Su"
+date: 2026-12-05
+subtitle: "Consumer research · Marketing analytics"
+format:
+  revealjs:
+    slide-level: 2
+    theme: white
+    css: slides.css
+    slide-number: c/t
+    progress: true
+    width: 1280
+    height: 720
+    transition: fade
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+## Research Objective
+
+<div class="eyebrow">01 / CONSUMER RESEARCH</div>
+
+:::: {.slide-grid .three}
+::: {.slide-card}
+**Credibility**
+
+Understand how consumers evaluate information and trust.
+:::
+
+::: {.slide-card}
+**Intention**
+
+Explore how digital experiences influence consultation intention.
+:::
+
+::: {.slide-card}
+**Decisions**
+
+Translate consumer insights into marketing recommendations.
+:::
+::::
+
+## Analytical Workflow
+
+<div class="eyebrow">02 / FROM DATA TO INSIGHTS</div>
+
+:::: {.slide-grid .four}
+::: {.slide-card}
+**01 · Collect**
+
+Gather survey responses and digital marketing metrics.
+:::
+
+::: {.slide-card}
+**02 · Prepare**
+
+Clean data and check missing values.
+:::
+
+::: {.slide-card}
+**03 · Analyze**
+
+Use R to summarize patterns and compare groups.
+:::
+
+::: {.slide-card}
+**04 · Communicate**
+
+Present findings through charts and recommendations.
+:::
+::::
+
+## Engagement by Channel
+
+<div class="eyebrow">03 / DATA VISUALIZATION WITH R</div>
+
+```{r}
+#| fig-width: 10
+#| fig-height: 3.6
+#| out-width: "85%"
+#| fig-align: center
+# Illustrative data, not actual campaign results
+channels <- c("Email", "Organic search", "Social media", "Paid search")
+engagement <- c(5.2, 4.5, 3.8, 3.1)
+par(mar = c(3.5, 9, 0.5, 2), las = 1, family = "sans", xaxs = "i")
+positions <- barplot(rev(engagement), names.arg = rev(channels),
+        horiz = TRUE, col = "#2563eb", border = NA,
+        xlim = c(0, 6.5), axes = FALSE, cex.names = 1.15)
+axis(1, at = 0:6, labels = paste0(0:6, "%"), col = "#cbd5e1", col.axis = "#475569")
+text(rev(engagement) + 0.12, positions, paste0(rev(engagement), "%"), pos = 4, col = "#0f172a", cex = 1.1)
+```
+
+::: {.small-note}
+Illustrative simulated engagement rates for visualization practice; not actual campaign results.
+:::
+
+## Marketing Implications
+
+<div class="eyebrow">04 / TURNING INSIGHTS INTO ACTION</div>
+
+:::: {.slide-grid .three}
+::: {.slide-card}
+**Content**
+
+Prioritize clear, credible and relevant information.
+:::
+
+::: {.slide-card}
+**Measurement**
+
+Track engagement and consultation-related outcomes.
+:::
+
+::: {.slide-card}
+**Evidence**
+
+Validate recommendations using actual consumer and campaign data.
+:::
+::::
+
+[Return to Portfolio](index.html){.return-link}

@@ -1,0 +1,96 @@
+---
+title: "Website Traffic Analytics"
+author: "Willy Su"
+date: 2026-12-08
+toc: false
+page-layout: full
+format:
+  html:
+    title-block-style: none
+---
+
+```{=html}
+<style>
+main:has(.traffic-banner) #title-block-header {display:none;}
+main:has(.traffic-banner) {max-width:1100px;width:100%;margin-inline:auto;padding-inline:clamp(16px,4vw,48px);}
+.traffic-banner {background:#173149;color:white;border-radius:22px;padding:clamp(24px,5vw,52px);margin:1.5rem 0 2rem;}
+.traffic-banner h1 {color:white;border:0;font-size:clamp(2rem,4vw,3rem);margin:.5rem 0;}
+.traffic-banner p {color:#e2e8f0;}
+.traffic-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:1.2rem 0 2rem;}
+.traffic-kpi,.traffic-panel {background:white;border:1px solid #dce4ec;border-radius:18px;padding:clamp(18px,3vw,30px);}
+.traffic-kpi p {margin:.3rem 0;color:#526477;font-size:.9rem;}
+.traffic-kpi strong {color:#173149;}
+.traffic-value {font-size:1.65rem;font-weight:700;color:#173149;margin:.6rem 0;}
+.traffic-panel {margin-bottom:20px;}
+.traffic-panel h2 {border:0;margin:0 0 1rem;padding:0;}
+.traffic-status {background:#f1f5f9;border-radius:12px;padding:1rem;margin:1rem 0;}
+@media(max-width:850px){.traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:480px){.traffic-grid{grid-template-columns:1fr;}}
+</style>
+```
+
+::: {.traffic-banner}
+GOOGLE ANALYTICS 4 · PORTFOLIO PERFORMANCE
+
+# Website Traffic Analytics
+
+Evaluate how visitors discover and interact with my professional portfolio using Google Analytics 4.
+:::
+
+::: {.traffic-status}
+**Reporting status:** Tracking setup pending. Reporting period: not yet available. No actual traffic results are claimed.
+:::
+
+::::: {.traffic-grid}
+::: {.traffic-kpi}
+**Active users**
+
+[Pending]{.traffic-value}
+
+Audience size
+:::
+
+::: {.traffic-kpi}
+**Sessions**
+
+[Pending]{.traffic-value}
+
+Website visits
+:::
+
+::: {.traffic-kpi}
+**Page views**
+
+[Pending]{.traffic-value}
+
+Content interest
+:::
+
+::: {.traffic-kpi}
+**Engagement rate**
+
+[Pending]{.traffic-value}
+
+Share of engaged sessions
+:::
+:::::
+
+::: {.traffic-panel}
+## Traffic Acquisition
+
+Identify how visitors reach the website using GA4 traffic acquisition reports. Channel and source results will be added after tracking is configured and data are available.
+:::
+
+::: {.traffic-panel}
+## User Engagement
+
+Review page views, engagement rate and popular pages to understand which portfolio content attracts visitor interest. Results are pending.
+:::
+
+::: {.traffic-panel}
+## Key Insights
+
+Actual metrics, charts and interpretation will be added once data are available. No conclusions about visitor behavior can be drawn yet.
+
+[View the synthetic analysis example](analysis-report.qmd) to see the intended analytical workflow.
+:::

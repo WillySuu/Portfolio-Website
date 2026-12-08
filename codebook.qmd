@@ -1,0 +1,16 @@
+---
+title: "Example Data Codebook"
+author: "Willy Su"
+date: 2026-12-05
+---
+
+Source: instructor-independent synthetic example created for this portfolio demonstration. Each row represents a hypothetical traffic channel, not an actual observation from GA4.
+
+| Variable | Type | Definition |
+|---|---|---|
+| channel | Character | Hypothetical acquisition channel |
+| sessions | Integer | Illustrative session count |
+| engaged_sessions | Integer | Illustrative engaged session count |
+| engagement_rate | Numeric | Engaged sessions divided by sessions |
+
+[Example CSV](data/example.csv)

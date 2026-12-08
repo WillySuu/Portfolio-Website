@@ -1,0 +1,96 @@
+---
+title: "Marketing Analytics"
+author: "Willy Su"
+date: 2026-12-07
+description: "Selected analytics coursework and reproducible research."
+toc: false
+page-layout: full
+format:
+  html:
+    css: styles.css
+    title-block-style: none
+---
+
+```{=html}
+<style>
+main:has(.dm-banner) #title-block-header {display:none;}
+main:has(.dm-banner) {max-width:1100px;width:100%;margin-inline:auto;padding-inline:clamp(16px,4vw,48px);}
+.dm-banner {background:#173149;color:#fff;border-radius:22px;padding:clamp(24px,5vw,52px);margin:1.5rem 0 2rem;}
+.dm-banner h1 {color:white;font-size:clamp(2rem,4vw,3rem);margin:.5rem 0;}
+.dm-banner .eyebrow {color:#b5c9dc;}
+.dm-banner p:last-child {margin-bottom:0;color:#e2e8f0;}
+.dm-case {border:1px solid #dce4ec;border-radius:18px;padding:clamp(20px,4vw,36px);margin-bottom:24px;background:white;}
+.dm-case h2 {border:0;margin:.4rem 0;padding:0;}
+.dm-case h3 {font-size:1.05rem;margin:1.2rem 0 .4rem;}
+.dm-subtitle {color:#526477;font-size:1.1rem;}
+.dm-note {color:#526477;font-size:.88rem;border-top:1px solid #dce4ec;padding-top:1rem;margin-top:1.4rem;}
+</style>
+```
+
+::: {.dm-banner}
+[Selected analytical work]{.eyebrow}
+
+# Marketing Analytics
+
+Using data preparation, statistical methods and visualization to support marketing decisions.
+:::
+
+:::: {.dm-case}
+[01 / SQL and cloud analytics]{.eyebrow}
+
+## SQL & BigQuery
+
+Practiced querying datasets, filtering records, joining tables and aggregating results to answer business questions. These techniques help turn raw records into useful summaries for marketing analysis.
+
+::: {.skill-list}
+[SQL]{.skill-pill} [BigQuery]{.skill-pill} [Data Aggregation]{.skill-pill}
+:::
+::::
+
+:::: {.dm-case}
+[02 / Marketing research coursework]{.eyebrow}
+
+## Case 31 — Data Preparation & Analysis
+
+Worked on preparing research data and organizing research questions, variables and appropriate statistical methods in an analysis table. This workflow helps connect research objectives with measurable evidence.
+
+::: {.skill-list}
+[Data Preparation]{.skill-pill} [Research Design]{.skill-pill}
+:::
+::::
+
+:::: {.dm-case}
+[03 / Statistical methods]{.eyebrow}
+
+## R & Statistical Analysis
+
+Studied confirmatory factor analysis (CFA) and structural equation modeling (SEM) in R. CFA evaluates how observed indicators relate to underlying constructs, while SEM can examine relationships between constructs. These methods are relevant to consumer research and measurement quality.
+
+::: {.skill-list}
+[R]{.skill-pill} [lavaan]{.skill-pill} [CFA]{.skill-pill} [SEM]{.skill-pill}
+:::
+::::
+
+:::: {.dm-case}
+[04 / Reproducible workflow]{.eyebrow}
+
+## Data Visualization & Reproducible Research
+
+Use Quarto to combine code, explanations and analytical outputs in a single report. The linked demonstration illustrates a reproducible workflow and documents variables in a codebook.
+
+[View analysis report](analysis-report.html){.portfolio-button .primary-button} [View codebook](codebook.html){.portfolio-button .secondary-button}
+
+::: {.dm-note}
+The linked demonstration uses synthetic data, not actual client or website performance. Coursework summaries above describe methods studied rather than verified project findings.
+:::
+::::
+
+:::: {.dm-case}
+[05 / Digital measurement]{.eyebrow}
+
+## Website Analytics
+
+Google Analytics 4 supports the measurement of website traffic, acquisition and engagement. The dedicated website analytics page describes the measurement plan.
+
+[Explore website traffic analytics](website-traffic.html){.portfolio-button .primary-button}
+::::

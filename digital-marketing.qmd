@@ -1,0 +1,88 @@
+---
+title: "Digital Marketing"
+author: "Willy Su"
+date: 2026-12-07
+description: "Selected digital marketing and consumer research projects."
+toc: false
+page-layout: full
+format:
+  html:
+    css: styles.css
+    title-block-style: none
+---
+
+```{=html}
+<style>
+main:has(.dm-banner) #title-block-header {display:none;}
+main:has(.dm-banner) {max-width:1100px;width:100%;margin-inline:auto;padding-inline:clamp(16px,4vw,48px);}
+.dm-banner {background:#173149;color:#fff;border-radius:22px;padding:clamp(24px,5vw,52px);margin:1.5rem 0 2rem;}
+.dm-banner h1 {color:white;font-size:clamp(2rem,4vw,3rem);margin:.5rem 0;}
+.dm-banner .eyebrow {color:#b5c9dc;}
+.dm-banner p:last-child {margin-bottom:0;color:#e2e8f0;}
+.dm-case {border:1px solid #dce4ec;border-radius:18px;padding:clamp(20px,4vw,36px);margin-bottom:24px;background:white;}
+.dm-case h2 {border:0;margin:.4rem 0;padding:0;}
+.dm-case h3 {font-size:1.05rem;margin:1.2rem 0 .4rem;}
+.dm-subtitle {color:#526477;font-size:1.1rem;}
+.dm-note {color:#526477;font-size:.88rem;border-top:1px solid #dce4ec;padding-top:1rem;margin-top:1.4rem;}
+</style>
+```
+
+::: {.dm-banner}
+[Selected projects]{.eyebrow}
+
+# Digital Marketing
+
+Applying marketing research and strategy to real-world business challenges.
+:::
+
+:::: {.dm-case}
+[01 / Graduate capstone project]{.eyebrow}
+
+## PhD Orthodontics
+
+[Consumer Insights & Marketing Research]{.dm-subtitle}
+
+### Project objective
+
+Explore how website information quality, credibility and trust relate to consultation intention among adults considering orthodontic treatment and parents seeking care for their children.
+
+### My contributions
+
+- Developed survey questions and a consumer research approach using Qualtrics.
+- Identified key measures of website trust, credibility, information quality and consultation intention.
+- Proposed descriptive statistics, group comparisons and regression where appropriate.
+
+::: {.skill-list}
+[Qualtrics]{.skill-pill} [Consumer Insights]{.skill-pill} [Survey Research]{.skill-pill} [Data Analysis]{.skill-pill}
+:::
+
+::: {.dm-note}
+Research design and proposed analysis; no confidential client data or unapproved findings are published here.
+:::
+::::
+
+:::: {.dm-case}
+[02 / Digital marketing plan]{.eyebrow}
+
+## Golf Performance Lab
+
+[Digital Marketing Strategy]{.dm-subtitle}
+
+### Project objective
+
+Develop practical strategies to increase brand awareness and customer engagement for a golf coaching business.
+
+### My contributions
+
+- Recommended social media content highlighting personalized coaching and swing analysis.
+- Proposed seasonal promotions and branded golf challenges to encourage engagement.
+- Identified implementation challenges, including limited marketing resources, staffing and data collection.
+
+::: {.skill-list}
+[Social Media]{.skill-pill} [Competitive Analysis]{.skill-pill} [Marketing Strategy]{.skill-pill} [Customer Engagement]{.skill-pill}
+:::
+
+::: {.dm-note}
+These are proposed marketing strategies, not measured campaign outcomes.
+:::
+::::

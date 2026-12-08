@@ -1,0 +1,142 @@
+---
+title: "Willy Su"
+author: "Willy Su"
+date: 2026-12-07
+description: "Digital marketing and analytics portfolio of Willy Su."
+toc: false
+page-layout: full
+format:
+  html:
+    css: styles.css
+    title-block-style: none
+    body-classes: portfolio-home
+---
+
+:::::::: {.portfolio-hero}
+::::::: {.hero-copy}
+[Digital marketing · Data analytics]{.eyebrow}
+
+# Hi, I'm Willy Su.
+
+[Turning data into meaningful marketing decisions.]{.hero-lead}
+
+I am pursuing a Master of Science in Digital Marketing at Cal Poly Pomona. My background in international business, business analysis and financial services informs my interest in data-driven marketing decisions.
+
+I am bilingual in English and Mandarin Chinese, with professional experience in insurance product analysis and eCommerce. I am interested in marketing analytics, consumer insights and digital marketing strategy roles.
+
+:::::: {.hero-actions}
+[Explore my work](#featured-work){.portfolio-button .primary-button}
+[View resume](resume.qmd){.portfolio-button .secondary-button}
+::::::
+:::::::
+::::::: {.hero-photo}
+![](images/profile.jpg){fig-alt="Portrait of Willy Su in Taipei"}
+:::::::
+::::::::
+
+:::::::: {.portfolio-section}
+[Selected projects]{.eyebrow}
+
+## Featured work {#featured-work}
+
+::::::: {.project-grid}
+:::::: {.project-card}
+[01 / Strategy]{.eyebrow}
+
+### Digital Marketing
+
+Consumer research and marketing strategy.
+
+[Explore project →](digital-marketing.qmd){.project-link}
+::::::
+:::::: {.project-card}
+[02 / Research]{.eyebrow}
+
+### Marketing Analytics
+
+SQL, R and reproducible analysis.
+
+[Explore project →](marketing-analytics.qmd){.project-link}
+::::::
+:::::: {.project-card}
+[03 / Measurement]{.eyebrow}
+
+### Website Traffic Analytics
+
+GA4 measurement and reporting.
+
+[Explore project →](website-traffic.qmd){.project-link}
+::::::
+:::::: {.project-card}
+[04 / Storytelling]{.eyebrow}
+
+### Research Presentation
+
+Communicating research insights with Reveal.js.
+
+[Explore project →](presentation.qmd){.project-link}
+::::::
+:::::::
+
+## Professional Skills
+
+::::::: {.project-grid}
+:::::: {.project-card}
+### Data & Analytics
+
+::::: {.skill-list}
+[Microsoft Excel]{.skill-pill} [R (Basic)]{.skill-pill} [SQL]{.skill-pill} [Google BigQuery]{.skill-pill} [Looker Studio (Foundational)]{.skill-pill}
+:::::
+::::::
+:::::: {.project-card}
+### Digital Marketing
+
+::::: {.skill-list}
+[Google Analytics 4]{.skill-pill} [Market Research]{.skill-pill} [Consumer Insights]{.skill-pill} [eCommerce]{.skill-pill} [Keyword Research]{.skill-pill}
+:::::
+::::::
+:::::: {.project-card}
+### Business & Strategy
+
+::::: {.skill-list}
+[Business Analysis]{.skill-pill} [Product Analysis]{.skill-pill} [Financial Services]{.skill-pill} [Client Communication]{.skill-pill}
+:::::
+::::::
+:::::: {.project-card}
+### Languages
+
+::::: {.skill-list}
+[English]{.skill-pill} [Mandarin Chinese]{.skill-pill} [Bilingual Communication]{.skill-pill}
+:::::
+::::::
+:::::::
+
+## Career Highlights
+
+::::::: {.project-grid}
+:::::: {.project-card .highlight-card}
+[15+]{.highlight-number}
+
+**Customized insurance quotes daily**
+
+TransGlobal Holding Company
+::::::
+:::::: {.project-card .highlight-card}
+[20+]{.highlight-number}
+
+**eCommerce listings optimized daily**
+
+The Best Qualifier
+::::::
+:::::: {.project-card}
+### Licensed Insurance Producer
+
+State of California
+::::::
+:::::: {.project-card}
+### Dean’s Honor List
+
+Cal Poly Pomona
+::::::
+:::::::
+::::::::

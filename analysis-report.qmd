@@ -1,0 +1,29 @@
+---
+title: "Reproducible Analytics Example"
+author: "Willy Su"
+date: 2026-12-05
+format:
+  html:
+    embed-resources: true
+---
+
+## Objective
+
+Demonstrate how to summarize engagement by acquisition channel using synthetic data. This is not actual GA4 traffic.
+
+## Analysis
+
+```{r}
+#| echo: true
+traffic <- read.csv("data/example.csv")
+traffic$engagement_rate <- traffic$engaged_sessions / traffic$sessions
+traffic
+barplot(traffic$engagement_rate * 100, names.arg = traffic$channel,
+        col = "#315d80", ylab = "Engagement rate (%)", ylim = c(0,100))
+```
+
+## Interpretation
+
+In this illustrative dataset, organic search has the highest engagement rate (70%). The example demonstrates a comparison method, not a finding about my portfolio.
+
+[Codebook](codebook.qmd)
