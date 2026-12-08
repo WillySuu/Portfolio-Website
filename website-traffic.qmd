@@ -20,12 +20,17 @@ main:has(.traffic-banner) {max-width:1100px;width:100%;margin-inline:auto;paddin
 .traffic-kpi,.traffic-panel {background:white;border:1px solid #dce4ec;border-radius:18px;padding:clamp(18px,3vw,30px);}
 .traffic-kpi p {margin:.3rem 0;color:#526477;font-size:.9rem;}
 .traffic-kpi strong {color:#173149;}
-.traffic-value {font-size:1.65rem;font-weight:700;color:#173149;margin:.6rem 0;}
+.traffic-value {display:block;font-size:2rem;font-weight:700;color:#173149;margin:.6rem 0;}
 .traffic-panel {margin-bottom:20px;}
 .traffic-panel h2 {border:0;margin:0 0 1rem;padding:0;}
 .traffic-status {background:#f1f5f9;border-radius:12px;padding:1rem;margin:1rem 0;}
+.traffic-active {color:#15803d;font-weight:700;}
+.traffic-bar-row {display:grid;grid-template-columns:180px 1fr 30px;align-items:center;gap:14px;margin:16px 0;}
+.traffic-bar-track {background:#edf2f7;border-radius:6px;overflow:hidden;}
+.traffic-bar {background:#173149;height:25px;border-radius:6px;}
+.traffic-note {color:#64748b;font-size:.85rem;margin-top:1.2rem;}
 @media(max-width:850px){.traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
-@media(max-width:480px){.traffic-grid{grid-template-columns:1fr;}}
+@media(max-width:480px){.traffic-grid{grid-template-columns:1fr;}.traffic-bar-row{grid-template-columns:110px 1fr 20px;font-size:.8rem;}}
 </style>
 ```
 
@@ -35,62 +40,141 @@ GOOGLE ANALYTICS 4 · PORTFOLIO PERFORMANCE
 # Website Traffic Analytics
 
 Evaluate how visitors discover and interact with my professional portfolio using Google Analytics 4.
+
+Willy Su · December 8, 2026
 :::
 
 ::: {.traffic-status}
-**Reporting status:** Tracking setup pending. Reporting period: not yet available. No actual traffic results are claimed.
+**Tracking status:** [Active]{.traffic-active}
+
+**Reporting period:** December 8, 2026 — Initial 30-minute realtime snapshot.
 :::
 
 ::::: {.traffic-grid}
 ::: {.traffic-kpi}
-**Active users**
+**Active Users**
 
-[Pending]{.traffic-value}
+[2]{.traffic-value}
 
-Audience size
+All tracked traffic
 :::
 
 ::: {.traffic-kpi}
-**Sessions**
+**Total Page Views**
 
-[Pending]{.traffic-value}
+[9]{.traffic-value}
 
-Website visits
+All tracked traffic
 :::
 
 ::: {.traffic-kpi}
-**Page views**
+**Published Website Views**
 
-[Pending]{.traffic-value}
+[7]{.traffic-value}
 
-Content interest
+Published website paths
 :::
 
 ::: {.traffic-kpi}
-**Engagement rate**
+**Published Pages Viewed**
 
-[Pending]{.traffic-value}
+[6]{.traffic-value}
 
-Share of engaged sessions
+Distinct published page paths
 :::
 :::::
 
 ::: {.traffic-panel}
+## Page Views by Page
+
+Initial page views recorded on the published portfolio website.
+
+```{=html}
+<div role="img" aria-label="Home: 2 views. Digital Marketing, Marketing Analytics, Presentation, Resume and Website Traffic Analytics: 1 view each.">
+
+<div class="traffic-bar-row">
+<span>Home</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:100%"></div></div>
+<strong>2</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Digital Marketing</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Marketing Analytics</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Presentation</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Resume</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+<div class="traffic-bar-row">
+<span>Website Traffic Analytics</span>
+<div class="traffic-bar-track"><div class="traffic-bar" style="width:50%"></div></div>
+<strong>1</strong>
+</div>
+
+</div>
+
+<p class="traffic-note">Source: Google Analytics 4, Realtime Pages, December 8, 2026.</p>
+```
+:::
+
+::: {.traffic-panel}
 ## Traffic Acquisition
 
-Identify how visitors reach the website using GA4 traffic acquisition reports. Channel and source results will be added after tracking is configured and data are available.
+Google Analytics 4 has been successfully configured to collect website traffic data. Future reports will examine traffic sources and acquisition channels to better understand how visitors discover the portfolio.
+
+Traffic source data are not yet available in the initial realtime report.
 :::
 
 ::: {.traffic-panel}
 ## User Engagement
 
-Review page views, engagement rate and popular pages to understand which portfolio content attracts visitor interest. Results are pending.
+The initial realtime report recorded nine total page views across seven page paths. Seven views were associated with the six published portfolio pages.
+
+The homepage received two views, while each of the other five published pages received one view. These results confirm that GA4 is collecting page-level activity across the main sections of the portfolio.
+
+Session and engagement rate data will be reviewed when standard reports become available.
 :::
 
 ::: {.traffic-panel}
 ## Key Insights
 
-Actual metrics, charts and interpretation will be added once data are available. No conclusions about visitor behavior can be drawn yet.
+- Google Analytics 4 tracking is active and receiving website activity.
+- All six main portfolio pages recorded at least one view.
+- The homepage received the highest number of views in the initial snapshot.
+- Additional data collection is needed to evaluate traffic patterns and visitor engagement.
+:::
+
+::: {.traffic-panel}
+## Data Source and Limitations
+
+**Data source:** Google Analytics 4 — Realtime Overview and Realtime Pages.
+
+**Collection date:** December 8, 2026.
+
+**Reporting window:** 30 minutes.
+
+The initial report includes two views from a page path without the published website prefix, which may represent local testing activity. These views are excluded from the published website chart but retained in the overall GA4 totals.
+
+The reported active user count may also include testing activity. Due to the limited reporting period and small sample size, the results should not be interpreted as representative of long-term website performance.
+
+The figures presented on this page are a static snapshot rather than a live dashboard.
 
 [View the synthetic analysis example](analysis-report.qmd) to see the intended analytical workflow.
 :::
