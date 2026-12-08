@@ -1,0 +1,17 @@
+.reveal { font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif; color: #0f172a; font-size: 30px; }
+.reveal h1, .reveal h2 { font-family: inherit; text-transform: none; letter-spacing: -0.035em; color: #0f172a; font-weight: 750; }
+.reveal h2 { font-size: 1.85em; margin-bottom: 0.45em; }
+.reveal #title-slide { box-sizing: border-box; background: #101e34; color: #e2e8f0; border-radius: 28px; padding: 65px 70px; }
+.reveal #title-slide h1 { color: #ffffff; font-size: 2.15em; line-height: 1.15; }
+.reveal #title-slide .subtitle { color: #bfdbfe; font-size: 1.05em; }
+.reveal #title-slide .date, .reveal #title-slide .quarto-title-author-name { color: #cbd5e1; font-size: 0.85em; }
+.reveal .eyebrow { color: #2563eb; font-size: 0.56em; font-weight: 750; letter-spacing: 0.12em; margin: 0 0 32px; }
+.reveal .slide-grid { display: grid; gap: 20px; align-items: stretch; margin: 24px 0 32px; }
+.reveal .slide-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.reveal .slide-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.reveal .slide-card { background: #f1f5f9; border: 1px solid #dbe3ee; border-top: 5px solid #2563eb; border-radius: 16px; padding: 24px; text-align: left; min-height: 190px; box-sizing: border-box; font-size: 0.85em; line-height: 1.45; }
+.reveal .slide-card strong { display: block; color: #1d4ed8; font-size: 1.15em; }
+.reveal .slide-card p { margin: 0 0 14px; }
+.reveal .small-note { font-size: 0.56em; color: #64748b; text-align: center; }
+.reveal a.return-link { display: inline-block; padding: 12px 24px; background: #1d4ed8; color: white; border-radius: 10px; font-size: 0.75em; text-decoration: none; }
+.reveal .progress { color: #2563eb; }
